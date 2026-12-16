@@ -2,7 +2,7 @@
   "latestVersionCode": 2,
   "latestVersionName": "1.0.2",
   "minimumVersionCode": 1,
-  "forceUpdate": false,
+  "forceUpdate": true,
   "updateTitle": "Update available",
   "updateMessage": "A new version of Nexa Official is available. Please update to continue enjoying the latest features.",
   "downloadUrl": "https://gofile.io/d/e4Ez5Hve",
