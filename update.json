@@ -1,0 +1,17 @@
+{
+  "latestVersionCode": 1,
+  "latestVersionName": "1.0.0",
+  "minimumVersionCode": 1,
+  "forceUpdate": false,
+  "updateTitle": "Update available",
+  "updateMessage": "A new version of Nexa Official is available. Please update to continue enjoying the latest features.",
+  "downloadUrl": "https://gofile.io/d/e4Ez5Hve",
+  "sha256": "6fab59d6c6e1865b496a88947503807e1e8a251618a391cd553820c593e11c9c",
+  "showAnnouncement": false,
+  "announcementTitle": "Thank You",
+  "announcementMessage": "Thank you for using Nexa Official.",
+  "announcementButtonText": "Join Channel",
+  "announcementButtonUrl": "https://whatsapp.com/channel/0029VbDcaoeChq6PVjfu1M1k",
+  "maintenanceMode": false,
+  "maintenanceMessage": ""
+}
