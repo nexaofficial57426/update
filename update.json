@@ -12,7 +12,7 @@
   "announcementMessage": "Thank you for using Nexa Official.",
   "announcementButtonText": "Join Channel",
   "announcementButtonUrl": "https://whatsapp.com/channel/0029VbDcaoeChq6PVjfu1M1k",
-  "maintenanceMode": true,
+  "maintenanceMode": false,
   "maintenanceTitle": "Scheduled Maintenance",
   "maintenanceMessage": "Nexa Official is currently under maintenance. Please try again later. Thank you for your patience.",
   "showFollowChannel": true,
