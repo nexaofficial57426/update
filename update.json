@@ -14,7 +14,7 @@
   "announcementButtonUrl": "https://whatsapp.com/channel/0029VbDcaoeChq6PVjfu1M1k",
   "maintenanceMode": false,
   "maintenanceMessage": "",
-  "disableFollowChannel": false,
+  "showFollowChannel": true,
   "followChannelTitle": "Follow Our Channel",
   "followChannelMessage": "Join our official WhatsApp channel for the latest updates, features and announcements.",
   "followChannelButtonText": "Join Channel",
