@@ -7,6 +7,7 @@
   "updateMessage": "A new version of Nexa Official is available. Please update to continue enjoying the latest features.",
   "downloadUrl": "https://gofile.io/d/e4Ez5Hve",
   "sha256": "6fab59d6c6e1865b496a88947503807e1e8a251618a391cd553820c593e11c9c",
+  "signingCertSha256": "49a6b425469c97007be997e4e44be135d2717b1619ba333a964dde4ad5d28639",
   "showAnnouncement": false,
   "announcementTitle": "Thank You",
   "announcementMessage": "Thank you for using Nexa Official.",
